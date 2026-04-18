@@ -1,0 +1,6 @@
+{
+  "name": "SNAKE://OS_AUDIO_NODE",
+  "description": "A cryptic, glitch-art music player and snake game terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
